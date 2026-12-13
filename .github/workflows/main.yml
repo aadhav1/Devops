@@ -1,0 +1,22 @@
+name : My first demonstraton github actions workflow pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      -name: welcome
+       run: echo "Welcome to github actions demo"
+
+      -name: Display current date
+       run: date
+
+      -name: Display current user
+       run: whoami
