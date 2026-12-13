@@ -1,4 +1,5 @@
-name : My first demonstraton github actions workflow pipeline
+
+name: My first demonstration GitHub Actions workflow pipeline
 
 on:
   push:
@@ -12,11 +13,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: welcome
-       run: echo "Welcome to github actions demo"
+      - name: Welcome
+        run: echo "Welcome to GitHub Actions demo"
 
       - name: Display current date
-       run: date
+        run: date
 
       - name: Display current user
-       run: whoami
+        run: whoami
