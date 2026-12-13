@@ -2,9 +2,6 @@
 name: My first demonstration GitHub Actions workflow pipeline
 
 on:
-  push:
-    branches:
-      - main
 
   workflow_dispatch:
 
