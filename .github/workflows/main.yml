@@ -12,11 +12,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      -name: welcome
+      - name: welcome
        run: echo "Welcome to github actions demo"
 
-      -name: Display current date
+      - name: Display current date
        run: date
 
-      -name: Display current user
+      - name: Display current user
        run: whoami
